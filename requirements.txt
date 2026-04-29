@@ -1,4 +1,5 @@
+tensorflow
 streamlit
 numpy
 pillow
-tensorflow
+matplotlib
